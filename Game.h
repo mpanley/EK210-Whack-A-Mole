@@ -11,14 +11,12 @@ class Game {
         void addTime(unsigned long ms);
         double getAverageTime() const;
         double getHitRate() const;
-        //void turnOff();
         void raiseMole();
         void retractMole();
         void update();
         bool isIdle();
         bool canAdapt();
         void begin();
-        //void reset();
         void restart();
 
     private:

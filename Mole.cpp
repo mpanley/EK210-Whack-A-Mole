@@ -58,21 +58,17 @@ void Mole::update()//continuously call update; iterate time,
 
 void Mole::checkButton()
 {
-    /*if (raised && digitalRead(buttonPin) == LOW)
-    {
-        registerHit();
-    }*/
-#if SIMULATE_HITS
-    if (raised && getTimeRaised() >= simDelayMs)
-    {
-        registerHit();
-    }
-#else
-    if (raised && digitalRead(buttonPin) == LOW)
-    {
-        registerHit();
-    }
-#endif
+    #if SIMULATE_HITS
+        if (raised && getTimeRaised() >= simDelayMs)
+        {
+            registerHit();
+        }
+    #else
+        if (raised && digitalRead(buttonPin) == LOW)
+        {
+            registerHit();
+        }
+    #endif
 }
 
 bool Mole::wasHit() const {return hit;}

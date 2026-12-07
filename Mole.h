@@ -19,7 +19,6 @@ class Mole {
         bool wasHit() const;
         bool isRaised() const;
         bool buttonPressed() const;
-        //bool isIdle() const;
         bool timedOut(unsigned long limitMS) const;
         unsigned long getTimeRaised() const;
         unsigned long getReactionTime() const;
