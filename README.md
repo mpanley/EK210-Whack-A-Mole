@@ -1,5 +1,5 @@
 # Time-Adapting Whack-A-Mole
-## EK210: Engineering Design Semester Project, Fall 2026
+## EK210: Engineering Design Semester Project
 ### Description: 
 A time-adapting whack-a-mole game for young children, built to help develop motor and reaction skills. The game measures player performance through metrics of reaction time and hit percentage, adapting the difficulty of the game to their skill level by adjusting both speed and number of moles raised concurrently.
 
